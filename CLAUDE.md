@@ -136,3 +136,8 @@ GRAPH_ANALYZER=<the analyzer> GOWORK=off go test -race -v -run 'TestTheDiagramMa
 
 Commits: conventional, authored as `kodflow` (the `post-commit` gate checks
 it), no AI attribution. Never delete `.github/workflows/post-commit.yml`.
+
+## How a change reaches main
+
+Pull requests go to `develop`. `main` moves only by a promotion the owner orders
+([kodflow/post-commit](https://github.com/kodflow/post-commit/blob/main/flow/README.md)).
